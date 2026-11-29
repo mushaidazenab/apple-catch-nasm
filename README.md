@@ -2,6 +2,11 @@
 
 A 16-bit real-mode text-mode game written in **NASM** assembly (`[org 0x0100]`) for **DOSBox**, rendering directly to `0xB800` video memory.
 
+## Gameplay Demo
+
+https://github.com/user-attachments/assets/f64a2b28-b1f7-4eb1-8ede-b21e325a6dc5
+
+
 ## Gameplay & Scoring
 - **Green Apple:** +5 points
 - **Red Apple:** +10 points
